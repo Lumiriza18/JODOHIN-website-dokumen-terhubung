@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>JODOHIN — Sistem Arsip Digital</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand"><div class="brand-icon"><img src="assets/jodohin-brand.png" alt=""></div><div><b>JODOHIN</b><small>SISTEM ARSIP DIGITAL</small></div></div>
+    <p class="side-caption">Sistem Digitalisasi dan Pelacakan Arsip KUA</p>
+    <nav id="nav">
+      <button data-page="beranda" class="active"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><span>Beranda</span></button>
+      <button data-page="arsip"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v4H4zM5 8h14v12H5zM9 12h6"/></svg><span>Arsip</span></button>
+      <button data-page="scanning"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.2"/></svg><span>Scanning</span></button>
+      <button data-page="sirkulasi"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 7h13l-3-3M17 17H4l3 3M20 7l-4 4M4 17l4-4"/></svg><span>Sirkulasi Arsip</span></button>
+      <button data-page="laporan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6zM15 3v5h4M9 17v-3M12 17v-6M15 17v-4"/></svg><span>Laporan</span></button>
+      <button data-page="pengaturan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5 14 4l1 2 2 .8 2-.5 1.5 2.6-1.3 1.7v2.3l1.3 1.7-1.5 2.6-2-.5-2 .8-1 2-3 .0-1-2-2-.8-2 .5-1.5-2.6 1.3-1.7v-2.3L4 8.9l1.5-2.6 2 .5 2-.8z"/><circle cx="12" cy="12" r="3"/></svg><span>Pengaturan</span></button>
+    </nav>
+    <div class="leaf-decoration" aria-hidden="true"><img src="assets/leaf-decoration.png" alt=""></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><strong id="top-title">Beranda</strong><div class="profile-wrap"><button class="user" id="profile-button" type="button" aria-expanded="false"><span>PK</span><b>Petugas KUA</b><small>⌄</small></button><div class="profile-menu" id="profile-menu" hidden><b>Petugas KUA</b><small>Administrator Arsip</small><button type="button" onclick="go('pengaturan');closeProfile()">Lihat profil</button><button type="button" onclick="toast('Fitur keluar memerlukan autentikasi backend.')">Keluar</button></div></div></header>
+    <section id="content" class="content"></section>
+  </main>
+</div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>
